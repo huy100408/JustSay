@@ -1,0 +1,7 @@
+// Copy to Company.xcconfig. $() prevents xcconfig from parsing // as a comment.
+// This file is intentionally not a place for API keys. Provision keys via Settings or the login Keychain.
+JUSTSAY_COMPANY_ENDPOINT = https:/$()/gateway.example.invalid/v1/messages
+JUSTSAY_COMPANY_MODEL = your-model-id
+JUSTSAY_COMPANY_POLICY_LOCK = NO
+JUSTSAY_COMPANY_VOCABULARY =
+JUSTSAY_COMPANY_TEMPLATE =

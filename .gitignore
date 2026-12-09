@@ -1,0 +1,13 @@
+/Config/Company.xcconfig
+/build/
+/dist/
+.build/
+DerivedData/
+*.bin
+*.gguf
+/models/
+*.dmg
+*.xcuserstate
+xcuserdata/
+.DS_Store
+.env*

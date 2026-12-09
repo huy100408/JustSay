@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Three moments in the JustSay! HUD</title>
+<desc id="desc">Illustrated states: Listening with a live waveform; Vietnamese PhoWhisper Transcribing; optional AI Polishing. These are editorial previews, not screenshots or performance measurements.</desc>
+<defs>
+  <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#1b282e"/><stop offset="1" stop-color="#10171d"/></linearGradient>
+  <linearGradient id="voice"><stop stop-color="#54dca5"/><stop offset="1" stop-color="#6cdbea"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#edf3ef}.muted{fill:#a6b6bb}.mono{font-family:'SFMono-Regular',Consolas,monospace;letter-spacing:1px}.still{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}</style>
+<rect x=".5" y=".5" width="1199" height="319" rx="18" fill="#0e141a" stroke="#2d3a42"/>
+<path d="M400 30V290M800 30V290" stroke="#2d3a42"/>
+<text x="32" y="43" class="mono muted" font-size="11">01 / CAPTURE</text>
+<text x="432" y="43" class="mono muted" font-size="11">02 / TRANSCRIBE</text>
+<text x="832" y="43" class="mono muted" font-size="11">03 / REFINE · OPTIONAL</text>
+<g transform="translate(28 79)">
+  <rect width="344" height="90" rx="45" fill="url(#panel)" stroke="#3c5256"/>
+  <circle cx="30" cy="45" r="4" fill="#65ddb9"/>
+  <text x="47" y="40" font-size="17" font-weight="600">Listening…</text>
+  <text x="47" y="61" class="muted" font-size="12">Đang nghe…</text>
+  <g fill="url(#voice)" class="motion">
+    <rect x="220" y="34" width="5" height="22" rx="2.5"><animate attributeName="height" values="22;42;22" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="34;24;34" dur="1s" repeatCount="indefinite"/></rect>
+    <rect x="232" y="25" width="5" height="40" rx="2.5"><animate attributeName="height" values="40;16;40" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="25;37;25" dur="1.3s" repeatCount="indefinite"/></rect>
+    <rect x="244" y="29" width="5" height="32" rx="2.5"><animate attributeName="height" values="32;54;32" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="29;18;29" dur="1.5s" repeatCount="indefinite"/></rect>
+    <rect x="256" y="20" width="5" height="50" rx="2.5"><animate attributeName="height" values="50;24;50" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="20;33;20" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="268" y="31" width="5" height="28" rx="2.5"><animate attributeName="height" values="28;42;28" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="31;24;31" dur="1.4s" repeatCount="indefinite"/></rect>
+    <rect x="280" y="36" width="5" height="18" rx="2.5"><animate attributeName="height" values="18;32;18" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="36;29;36" dur="1.1s" repeatCount="indefinite"/></rect>
+  </g>
+  <path class="still" d="M222 35v20m12-30v40m12-36v32m12-41v50m12-39v28m12-23v18" stroke="url(#voice)" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(428 79)">
+  <rect width="344" height="90" rx="45" fill="url(#panel)" stroke="#3c5256"/>
+  <text x="25" y="39" font-size="17" font-weight="600">Đang chép lời…</text>
+  <text x="25" y="61" class="muted" font-size="12">PhoWhisper · Tiếng Việt</text>
+  <g fill="#6cdbea"><circle cx="276" cy="45" r="3"/><circle cx="288" cy="45" r="3"/><circle cx="300" cy="45" r="3"/></g>
+  <g class="motion" fill="#edf3ef"><circle cx="276" cy="45" r="3"><animate attributeName="opacity" values="1;0;0;1" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="288" cy="45" r="3"><animate attributeName="opacity" values="0;1;0;0" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="300" cy="45" r="3"><animate attributeName="opacity" values="0;0;1;0" dur="1.8s" repeatCount="indefinite"/></circle></g>
+</g>
+<g transform="translate(828 79)">
+  <rect width="344" height="90" rx="45" fill="url(#panel)" stroke="#575042"/>
+  <text x="25" y="39" font-size="17" font-weight="600">AI Polishing…</text>
+  <text x="25" y="61" class="muted" font-size="12">Đang trau chuốt câu chữ…</text>
+  <path d="M290 27l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" stroke="#eac68a" fill="none" stroke-width="1.7"/>
+  <path class="motion" d="M290 27l5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" stroke="#fff1d5" fill="none" stroke-width="2" stroke-dasharray="13 100"><animate attributeName="stroke-dashoffset" values="0;-100" dur="4s" repeatCount="indefinite"/></path>
+</g>
+<text x="32" y="216" font-size="16">Speak into the focused app.</text>
+<text x="32" y="241" class="muted" font-size="13">Hold Fn, or toggle ⌥ Space.</text>
+<text x="432" y="216" font-size="16">Keep Vietnamese on-device.</text>
+<text x="432" y="241" class="muted" font-size="13">Local model · Unicode NFC text.</text>
+<text x="832" y="216" font-size="16">Choose what leaves your Mac.</text>
+<text x="832" y="241" class="muted" font-size="13">Local Ollama or an opt-in provider.</text>
+<text x="32" y="290" class="mono muted" font-size="10">ILLUSTRATED HUD STATES · NOT A SCREENSHOT · MOTION IS NOT A FRAME-RATE CLAIM</text>
+</svg>

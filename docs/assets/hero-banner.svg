@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">JustSay! — your voice, on your Mac.</title>
+  <desc id="desc">Offline macOS Voice Dictation &amp; Real-World AI Notetaker. Built by Nguyen Thai Huy. An illustrated Dynamic Island pill has emerald-to-cyan animated audio bars. Motion has a reduced-motion fallback.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#182b2b"/><stop offset=".55" stop-color="#0e171b"/><stop offset="1" stop-color="#0c1015"/></linearGradient>
+    <linearGradient id="voice"><stop stop-color="#4bdfa8"/><stop offset="1" stop-color="#67dce8"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#203135"/><stop offset="1" stop-color="#10191e"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a3e6d4" stroke-opacity=".035"/></pattern>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#eef5f1}.mono{font-family:'SFMono-Regular',Consolas,monospace;font-size:12px;letter-spacing:2px;fill:#a3b7b6}.muted{fill:#acbfbd}.still{display:none}@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}}
+  </style>
+  <rect x=".5" y=".5" width="1199" height="339" rx="20" fill="url(#surface)" stroke="#304044"/>
+  <rect x="1" y="1" width="1198" height="338" rx="20" fill="url(#grid)"/>
+  <path d="M748 40V260" stroke="#304044"/>
+  <text x="52" y="49" class="mono">VOICE, WITHOUT THE ROUND TRIP.</text>
+  <text x="48" y="137" font-size="86" font-weight="700" letter-spacing="-5">JustSay<tspan fill="#65ddb9">!</tspan></text>
+  <text x="52" y="183" font-size="23">Offline macOS Voice Dictation</text>
+  <text x="52" y="214" font-size="23" class="muted">&amp; Real-World AI Notetaker</text>
+  <text x="52" y="249" class="mono" style="letter-spacing:1px">YOUR WORDS. YOUR WORKFLOW. YOUR MAC.</text>
+  <text x="800" y="63" class="mono">A SMALL PRESENCE.</text>
+  <text x="800" y="86" class="mono">A CLEAR SIGNAL.</text>
+  <rect x="794" y="115" width="352" height="100" rx="50" fill="#000" opacity=".28"/>
+  <rect x="794" y="109" width="352" height="100" rx="50" fill="url(#glass)" stroke="#3d5355"/>
+  <circle cx="827" cy="159" r="5" fill="#65ddb9"/>
+  <text x="845" y="155" font-size="17" font-weight="600">Listening</text>
+  <text x="845" y="176" font-size="12" class="muted">Nhấn giữ để nói</text>
+  <g fill="url(#voice)" class="motion">
+    <rect x="994" y="147" width="5" height="24" rx="2.5"><animate attributeName="height" values="24;46;24" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="147;136;147" dur="1.1s" repeatCount="indefinite"/></rect>
+    <rect x="1005" y="137" width="5" height="44" rx="2.5"><animate attributeName="height" values="44;18;44" dur="1.3s" repeatCount="indefinite"/><animate attributeName="y" values="137;150;137" dur="1.3s" repeatCount="indefinite"/></rect>
+    <rect x="1016" y="143" width="5" height="32" rx="2.5"><animate attributeName="height" values="32;58;32" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="143;130;143" dur="1.6s" repeatCount="indefinite"/></rect>
+    <rect x="1027" y="131" width="5" height="56" rx="2.5"><animate attributeName="height" values="56;26;56" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="131;146;131" dur="1.2s" repeatCount="indefinite"/></rect>
+    <rect x="1038" y="140" width="5" height="38" rx="2.5"><animate attributeName="height" values="38;16;38" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="140;151;140" dur="1.4s" repeatCount="indefinite"/></rect>
+    <rect x="1049" y="146" width="5" height="26" rx="2.5"><animate attributeName="height" values="26;50;26" dur="1s" repeatCount="indefinite"/><animate attributeName="y" values="146;134;146" dur="1s" repeatCount="indefinite"/></rect>
+    <rect x="1060" y="139" width="5" height="40" rx="2.5"><animate attributeName="height" values="40;20;40" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="139;149;139" dur="1.7s" repeatCount="indefinite"/></rect>
+    <rect x="1071" y="148" width="5" height="22" rx="2.5"><animate attributeName="height" values="22;36;22" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="148;141;148" dur="1.2s" repeatCount="indefinite"/></rect>
+  </g>
+  <path class="still" d="M996 149v20m11-31v42m11-35v28m11-41v54m11-45v36m11-29v22m11-31v40m11-30v20" stroke="url(#voice)" stroke-width="5" stroke-linecap="round"/>
+  <text x="800" y="247" font-size="13" class="muted">On-device speech. Optional AI.</text>
+  <path d="M32 279H1168" stroke="#304044"/>
+  <circle cx="56" cy="310" r="3" fill="#65ddb9"/>
+  <text x="70" y="314" class="mono" style="letter-spacing:1px">LOCAL FIRST · EN / VI</text>
+  <text x="1148" y="315" text-anchor="end" font-size="13" class="muted">Built by Nguyen Thai Huy</text>
+</svg>

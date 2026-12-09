@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JustSay! · Architecture</title>
+<style>
+:root{color-scheme:dark;background:#090f1e;color:#ecf4ff;font:16px system-ui}body{margin:auto;max-width:960px;padding:32px}h1{font-size:2.4rem;margin-bottom:0}.muted{color:#a0aec6}svg{width:100%;height:auto;border:1px solid #24324a;border-radius:14px;background:#0b1324}svg text{font:15px system-ui;fill:#e7eefb}svg .detail{font:12px ui-monospace,monospace;fill:#afbed7}.flow{fill:none;stroke:#8498b8;stroke-width:2;marker-end:url(#arrow)}.optional{stroke-dasharray:5 5}.node{stroke-width:1.4;rx:9}.front{stroke:#22d3ee;fill:#102b3a}.back{stroke:#34d399;fill:#0d2b2b}.store{stroke:#a78bfa;fill:#211e40}.external{stroke:#94a3b8;fill:#1a2440}footer{margin-top:24px;color:#a0aec6}a{color:#67e8f9}
+</style>
+<h1>JustSay!</h1><p class="muted">On-device dictation, meeting recording, and optional AI notes.</p>
+<svg viewBox="0 0 920 400" role="img" aria-labelledby="arch-title arch-desc">
+<title id="arch-title">JustSay data flow</title><desc id="arch-desc">Microphone and ScreenCaptureKit feed whisper.cpp. Local rules prepare the transcript for history, Markdown or cursor insertion. Only when enabled does text go to an AI provider.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#16233b"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8498b8"/></marker></defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<path class="flow" d="M225 80H273Q291 80 291 98V115H339"/><path class="flow" d="M225 177H273Q291 177 291 159V140H339"/>
+<path class="flow" d="M529 128H649"/><path class="flow" d="M750 164V210"/>
+<path class="flow optional" d="M431 164V217"/><path class="flow optional" d="M529 248H649"/>
+<path class="flow" d="M750 279V309"/>
+<g transform="translate(35 49)"><rect class="node front" width="190" height="63"/><text x="12" y="25">Global dictation</text><text class="detail" x="12" y="46">CGEventTap + AVAudioEngine</text></g>
+<g transform="translate(35 145)"><rect class="node front" width="190" height="63"/><text x="12" y="25">Meeting recorder</text><text class="detail" x="12" y="46">ScreenCaptureKit + mic</text></g>
+<g transform="translate(339 98)"><rect class="node back" width="190" height="66"/><text x="12" y="27">whisper.cpp</text><text class="detail" x="12" y="48">Local Metal / CPU inference</text></g>
+<g transform="translate(649 98)"><rect class="node back" width="202" height="66"/><text x="12" y="27">Dictionary &amp; snippets</text><text class="detail" x="12" y="48">Deterministic text rules</text></g>
+<g transform="translate(339 217)"><rect class="node external" width="190" height="64"/><text x="12" y="25">Optional provider</text><text class="detail" x="12" y="46">Local or remote · text only</text></g>
+<g transform="translate(649 211)"><rect class="node store" width="202" height="68"/><text x="12" y="28">Local notes and audio</text><text class="detail" x="12" y="49">Application Support / JustSay</text></g>
+<g transform="translate(649 310)"><rect class="node front" width="202" height="60"/><text x="12" y="25">Deliver</text><text class="detail" x="12" y="45">Cursor · Clipboard · Markdown</text></g>
+</svg>
+<footer><a href="https://github.com/huy100408/JustSay">Built by Nguyen Thai Huy</a></footer></html>
